@@ -1,10 +1,10 @@
 
-### Week 3 <-- We are Here
+### Week 3 
 * Check resources
 * Decide project goal and workflow
 * Complete [Project Specifications](https://github.com/shl202/BirdNest/blob/master/ProjectSpecifications.pdf)
 
-### Week 4
+### Week 4 <-- We are Here
 * Setup [Project Webpage](https://github.com/shl202/BirdNest/wiki)
 * Start Implementation for Near IR camera (Infrared)
 
