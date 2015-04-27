@@ -1,4 +1,4 @@
-### Week 4
+### Week 4 Update
 This week, we got some near IR images of wetland from taken from San Elijo. We Calculate the NDVI index and threshold the image base on the index calculated, here's an example:
 
 Near - G - B image we got:
