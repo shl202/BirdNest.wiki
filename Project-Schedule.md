@@ -4,11 +4,12 @@
 * Decide project goal and workflow
 * Complete [Project Specifications](https://github.com/shl202/BirdNest/blob/master/ProjectSpecifications.pdf)
 
-### Week 4 <-- We are Here
+### Week 4 
 * Setup [Project Webpage](https://github.com/shl202/BirdNest/wiki)
 * Start Implementation for Near IR camera (Infrared)
+* [Weekly Update](https://github.com/shl202/BirdNest/wiki/Weekly-Updates)
 
-### Week 5
+### Week 5 <-- We are Here
 * Oral Update of progress
 
 ### Week 6
