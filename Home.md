@@ -11,3 +11,5 @@ This project aims to provide ecologists a detection mechanism that could be moun
 [3. Constraints and Risks](https://github.com/shl202/BirdNest/wiki/Constraints-and-Risks)
 
 [4. Project Schedule](https://github.com/shl202/BirdNest/wiki/Project-Schedule) 
+
+[5. Weekly Updates](https://github.com/shl202/BirdNest/wiki/Weekly-Updates)
