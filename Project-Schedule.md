@@ -14,7 +14,7 @@
 * See our Presentation slides [Here] (https://docs.google.com/presentation/d/1tNfWy08-RXm2c2xE2eUaKph-fDuLiPNhgq6m1tH5Guo/edit?usp=sharing)
 
 ### Week 6
-* Milestone 1 - Finish Implementation of Near IR camera
+* Milestone 1 - Use Near IR images to reduce the search area by 75%.
 
 ### Week 7
 * Start Far IR camera (Thermal)
