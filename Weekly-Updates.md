@@ -1,5 +1,5 @@
 ### Week 5 Update
-This week, we did some research and read some papers to find out out to improve our method to find bird nests. Here's our new proposed plan:
+This week, we did some research and read some papers to get some inspiration to improve our method to find bird nests. Here's our proposed next steps:
 
 **Step 1: Use Machine Learning Algorithm to Identify Non-bird-nests**
 
