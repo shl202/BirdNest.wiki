@@ -9,6 +9,7 @@ We plan to use textures as a feature to identify and classify the following from
 * Soil
 * Grass 
 * Leaves
+
 After we classify all of these from the search area, we'll have a better idea what areas to look at.
 
 
