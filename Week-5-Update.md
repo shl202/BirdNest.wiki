@@ -1,3 +1,11 @@
+### [Milestone Update](https://github.com/shl202/BirdNest/blob/master/doc/ProjectMilestoneReport.pdf)
+
+May 5, 2015
+
+### [Week 5 Update](https://github.com/shl202/BirdNest/wiki/Week-5-Update)
+
+May 1, 2015
+
 This week, we did some research and read some papers to get some inspiration to improve our method to find bird nests. Here's our proposed next steps:
 
 **Step 1: Use Machine Learning Algorithm to Identify Non-bird-nests**
@@ -22,3 +30,8 @@ Something of the like:
 * Grass -> 0.2 pts
 * Leaves -> 0.5 pts
 * Unknown -> 1.0 pts
+______________________________________________________________________________________________________________
+
+### [Week 4 Update](https://github.com/shl202/BirdNest/wiki/Week-4-Update)
+
+April 24, 2015
