@@ -1,7 +1,7 @@
 
 ### Week 3 
 * Check resources
-* Decide project goal and workflow
+* Decide project goal and work flow
 * Complete [Project Specifications](https://github.com/shl202/BirdNest/blob/master/ProjectSpecifications.pdf)
 
 ### Week 4 
@@ -9,14 +9,17 @@
 * Start Implementation for Near IR camera (Infrared)
 * [Weekly Update](https://github.com/shl202/BirdNest/wiki/Weekly-Updates)
 
-### Week 5 <-- We are Here
+### Week 5 
 * Oral Update of progress
 * See our Presentation slides [Here] (https://docs.google.com/presentation/d/1tNfWy08-RXm2c2xE2eUaKph-fDuLiPNhgq6m1tH5Guo/edit?usp=sharing)
 
-### Week 6
-* Milestone 1 - Use Near IR images to reduce the search area by 75%.
+### Week 6 <-- We are Here
+* Collect Training Data
+* Try Classification by texture and train
+* Use our result to find non-bird-nests objects
 
 ### Week 7
+* Finish up analysis of Near IR images.
 * Start Far IR camera (Thermal)
 * Start acoustic impact measurement and research
 
