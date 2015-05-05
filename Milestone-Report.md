@@ -2,7 +2,7 @@
 
 May 5, 2015
 
-![](https://github.com/shl202/BirdNest/blob/master/doc/ProjectMilestoneReport.pdf)
+![Milestone Report](https://github.com/shl202/BirdNest/blob/master/doc/ProjectMilestoneReport.pdf)
 
 _____________________________________________________________________________________________________________
 
