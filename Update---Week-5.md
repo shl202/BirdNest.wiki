@@ -4,7 +4,7 @@ May 5, 2015
 
 _____________________________________________________________________________________________________________
 
-### [Week 5 Update](https://github.com/shl202/BirdNest/wiki/Week-5-Update)
+### [Update - Week 5 ](https://github.com/shl202/BirdNest/wiki/Week-5-Update)
 
 May 1, 2015
 
@@ -35,7 +35,7 @@ Something of the like:
 
 _____________________________________________________________________________________________________________
 
-### [Week 4 Update](https://github.com/shl202/BirdNest/wiki/Week-4-Update)
+### [Update - Week 4](https://github.com/shl202/BirdNest/wiki/Week-4-Update)
 
 April 24, 2015
 
