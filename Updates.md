@@ -1,11 +1,11 @@
-[Milestone Update](https://github.com/shl202/BirdNest/blob/master/doc/ProjectMilestoneReport.pdf)
+### [Milestone Update](https://github.com/shl202/BirdNest/blob/master/doc/ProjectMilestoneReport.pdf)
 
 May 5, 2015
 
-[Week 5 Update](https://github.com/shl202/BirdNest/wiki/Week-5-Update)
+### [Week 5 Update](https://github.com/shl202/BirdNest/wiki/Week-5-Update)
 
 May 1, 2015
 
-[Week 4 Update](https://github.com/shl202/BirdNest/wiki/Week-4-Update)
+### [Week 4 Update](https://github.com/shl202/BirdNest/wiki/Week-4-Update)
 
 April 24, 2015
