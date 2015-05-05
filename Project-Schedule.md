@@ -15,6 +15,7 @@
 * [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-5-Updates)
 
 ### Week 6 <-- We are Here
+* [Milestone Report](https://github.com/shl202/BirdNest/blob/master/doc/ProjectMilestoneReport.pdf)
 * Collect Training Data
 * Try Classification by texture and train
 * Use our result to find non-bird-nests objects
