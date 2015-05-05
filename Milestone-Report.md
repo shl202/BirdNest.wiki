@@ -2,8 +2,6 @@
 
 May 5, 2015
 
-![Milestone Report](https://github.com/shl202/BirdNest/blob/master/doc/ProjectMilestoneReport.pdf)
-
 _____________________________________________________________________________________________________________
 
 ### [Week 5 Update](https://github.com/shl202/BirdNest/wiki/Week-5-Update)
