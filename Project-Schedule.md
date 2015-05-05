@@ -12,6 +12,7 @@
 ### Week 5 
 * Oral Update of progress
 * See our Presentation slides [Here] (https://docs.google.com/presentation/d/1tNfWy08-RXm2c2xE2eUaKph-fDuLiPNhgq6m1tH5Guo/edit?usp=sharing)
+* [Weekly Update](https://github.com/shl202/BirdNest/wiki/Weekly-Updates)
 
 ### Week 6 <-- We are Here
 * Collect Training Data
