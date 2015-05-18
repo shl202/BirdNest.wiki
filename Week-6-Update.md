@@ -1,5 +1,4 @@
-### [Week 7 Update ](http://github.com/shl202/BirdNest/wiki/Week-7-Update)
-
+[Week 7 Update ](http://github.com/shl202/BirdNest/wiki/Week-7-Update)
 May 15, 2015
 
 _____________________________________________________________________________________________________________
@@ -14,20 +13,11 @@ We have some Matlab code to run the training algorithm and the code compiled; ho
 
 _____________________________________________________________________________________________________________
 
-### [Milestone Update](https://github.com/shl202/BirdNest/blob/master/doc/ProjectMilestoneReport.pdf)
-
+[Milestone Update](https://github.com/shl202/BirdNest/blob/master/doc/ProjectMilestoneReport.pdf)
 May 5, 2015
 
-_____________________________________________________________________________________________________________
-
-### [Week 5 Update](https://github.com/shl202/BirdNest/wiki/Week-5-Update)
-
+[Week 5 Update](https://github.com/shl202/BirdNest/wiki/Week-5-Update)
 May 1, 2015
 
-_____________________________________________________________________________________________________________
-
-### [Week 4 Update](https://github.com/shl202/BirdNest/wiki/Week-4-Update)
-
+[Week 4 Update](https://github.com/shl202/BirdNest/wiki/Week-4-Update)
 April 24, 2015
-
-_____________________________________________________________________________________________________________
