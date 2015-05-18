@@ -1,5 +1,4 @@
-### [Week 6 Update ](http://github.com/shl202/BirdNest/wiki/Week-6-Update)
-
+[Week 6 Update ](http://github.com/shl202/BirdNest/wiki/Week-6-Update) 
 May 8, 2015
 
 _____________________________________________________________________________________________________________
