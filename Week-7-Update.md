@@ -7,8 +7,8 @@ Our labor is not in vain!!!
 This week, we got the classification algorithm to work decent sample size, and have a quite satisfactory accuracy. We plan to use this as another layer of information we can use to find bird’s nests! We are considering the following approaches for the upcoming week(s):
 
 1. Location the environment birds build their nests in (namely trees)
-* Identify and remove dead material from the images (rock, road, water, etc) using NDVI.
-* Use machine learning algorithm to find leaves among the living material and give them a higher normalized   score for the picture.
+ * Identify and remove dead material from the images (rock, road, water, etc) using NDVI.
+ * Use machine learning algorithm to find leaves among the living material and give them a higher normalized   score for the picture.
 
 2. Location unidentified objects and assume there’s a chance that’s bird nest
 * Identify and remove living material from the images (leaves, grass, etc) using NDVI.
