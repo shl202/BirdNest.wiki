@@ -28,6 +28,7 @@
 * [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-7-Update)
 
 ### Week 8  <-- We are Here 
+* [Final Milestone Report](https://github.com/shl202/BirdNest/blob/master/doc/FinalProjectMilestoneReport.pdf)
 * Finish acoustic impact measurement and research.
 * Integrate machine learning algorithm with Near IR result to produce more accurate result.
 
