@@ -11,13 +11,13 @@ This week, we got the classification algorithm to work decent sample size, and h
  * Use machine learning algorithm to find leaves among the living material and give them a higher normalized   score for the picture.
 
 2. Location unidentified objects and assume there’s a chance that’s bird nest
-* Identify and remove living material from the images (leaves, grass, etc) using NDVI.
-* Use machine learning algorithm to identify and remove road, water, rock, etc.
-* Assume remaining materials could be bird nests and give them a higher normalized score for the picture.
+ * Identify and remove living material from the images (leaves, grass, etc) using NDVI.
+ * Use machine learning algorithm to identify and remove road, water, rock, etc.
+ * Assume remaining materials could be bird nests and give them a higher normalized score for the picture.
 
 3. Why not use both?
-* Use both methods 1 and 2 to find the score of the image.
-* Use both scores to produce the final result!
+ * Use both methods 1 and 2 to find the score of the image.
+ * Use both scores to produce the final result!
 
 ### [Week 6 Update ](http://github.com/shl202/BirdNest/wiki/Week-6-Update)
 
