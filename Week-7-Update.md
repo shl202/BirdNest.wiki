@@ -4,7 +4,7 @@ May 15, 2015
 
 Our labor is not in vain!!!
 
-This week, we got the classification algorithm to work decent sample size, and have a quite satisfactory accuracy. We plan to use this as another layer of information we can use to find bird’s nests! We are considering the following approaches for the upcoming week(s):
+This week, we got the classification algorithm to work decent sample size, and have a quite satisfactory accuracy. See our detailed classification report [here ](https://github.com/shl202/BirdNest/blob/master/doc/Classification%20Report.pdf). We plan to use this as another layer of information we can use to find bird’s nests! We are considering the following approaches for the upcoming week(s):
 
 1. Location the environment birds build their nests in (namely trees)
  * Identify and remove dead material from the images (rock, road, water, etc) using NDVI.
@@ -18,6 +18,9 @@ This week, we got the classification algorithm to work decent sample size, and h
 3. Why not use both?
  * Use both methods 1 and 2 to find the score of the image.
  * Use both scores to produce the final result!
+
+_____________________________________________________________________________________________________________
+
 
 ### [Week 6 Update ](http://github.com/shl202/BirdNest/wiki/Week-6-Update)
 
