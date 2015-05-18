@@ -7,26 +7,29 @@
 ### Week 4 
 * Setup [Project Webpage](https://github.com/shl202/BirdNest/wiki)
 * Start Implementation for Near IR camera (Infrared)
-* [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-4-Updates)
+* [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-4-Update)
 
 ### Week 5 
 * Oral Update of progress
 * See our Presentation slides [Here] (https://docs.google.com/presentation/d/1tNfWy08-RXm2c2xE2eUaKph-fDuLiPNhgq6m1tH5Guo/edit?usp=sharing)
-* [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-5-Updates)
+* [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-5-Update)
 
-### Week 6 <-- We are Here
+### Week 6 
 * [Milestone Report](https://github.com/shl202/BirdNest/blob/master/doc/ProjectMilestoneReport.pdf)
 * Collect Training Data
 * Try Classification by texture and train
 * Use our result to find non-bird-nests objects
+* [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-6-Update)
 
 ### Week 7
-* Finish up analysis of Near IR images.
-* Start Far IR camera (Thermal)
-* Start acoustic impact measurement and research
+* Finish up classification using machine learning.
+* Extract more sample images.
+* Start acoustic impact measurement and research.
+* [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-7-Update)
 
-### Week 8    
-* Milestone 2 - Finish Implementation Far IR camera (Thermal) & acoustic impact measurement and research.
+### Week 8  <-- We are Here 
+* Finish acoustic impact measurement and research.
+* Integrate machine learning algorithm with Near IR result to produce more accurate result.
 
 ### Week 9
 * Buffer for slipped Objectives
