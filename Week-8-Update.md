@@ -1,6 +1,6 @@
 ### [Week 8 Update ](http://github.com/shl202/BirdNest/wiki/Week-8-Update)
 
-May 15, 2015
+May 12, 2015
 
 This week we got the UMIK1 calibrated microphone from Eric and set up Room EQ Wizard, an application to analyze acoustic impact. We had some trouble setting it up on Ubuntu 14.04, but we successfully set it up in Windows 8.1, so the analysis will be done on Cloud's laptop, now we need to find out how is the measurement taken and dig into some papers to see how much noise airplanes that flies over the landscape makes. 
 
