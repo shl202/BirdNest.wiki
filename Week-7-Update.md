@@ -4,7 +4,7 @@ May 22, 2015
 [Final Milestone Update](https://github.com/shl202/BirdNest/blob/master/doc/FinalProjectMilestoneReport.pdf)
 May 17, 2015
 
-_____________________________________________________________________________________________________________
+__________________________________________________________________________________________________________
 
 ### [Week 7 Update ](http://github.com/shl202/BirdNest/wiki/Week-7-Update)
 
@@ -27,7 +27,7 @@ This week, we got the classification algorithm to work decent sample size, and h
  * Use both methods 1 and 2 to find the score of the image.
  * Use both scores to produce the final result!
 
-_____________________________________________________________________________________________________________
+__________________________________________________________________________________________________________
 
 
 [Week 6 Update ](http://github.com/shl202/BirdNest/wiki/Week-6-Update)
