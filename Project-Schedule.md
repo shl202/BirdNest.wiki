@@ -27,16 +27,18 @@
 * Start acoustic impact measurement and research.
 * [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-7-Update)
 
-### Week 8  <-- We are Here 
+### Week 8   
 * [Final Milestone Report](https://github.com/shl202/BirdNest/blob/master/doc/FinalProjectMilestoneReport.pdf)
 * Finish acoustic impact measurement and research.
 * Integrate machine learning algorithm with Near IR result to produce more accurate result.
+* [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-8-Update)
 
-### Week 9
+### Week 9 
 * Buffer for slipped Objectives
-* Fine tune
-* Make Video Demo
+* [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-9-Update)
 
-### Week 10
+### Week 10 <-- We are Here
+* Make Video Demo
+* Write Project Report
 * Presentations!!!
 * Celebrations!!!
