@@ -2,6 +2,7 @@ Welcome to the BirdNest wiki!
 
 This project aims to provide ecologists a detection mechanism that could be mounted on an airborne device to easily scan an area and identify religions that are potentially bird’s habitations.
 
+![Finding Bird Nests](https://github.com/shl202/BirdNest/blob/master/images/Finding%20Bird%20Nest.png)
 
 ## Table of Content
 [1. Project Approach](https://github.com/shl202/BirdNest/wiki/Project-Approach) 
