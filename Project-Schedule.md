@@ -38,7 +38,5 @@
 * [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-9-Update)
 
 ### Week 10 <-- We are Here
-* Make Video Demo
-* Write Project Report
-* Presentations!!!
-* Celebrations!!!
+* Make [Video Demo](https://github.com/shl202/BirdNest/blob/master/images/Finding%20Bird%20Nest.png)](http://youtu.be/JfbsgYltWcQ)
+* Write [Project Report](https://github.com/shl202/BirdNest/blob/master/doc/Bird%20Nest%20Final%20Report.pdf)
