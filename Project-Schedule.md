@@ -37,6 +37,8 @@
 * Buffer for slipped Objectives
 * [Weekly Update](https://github.com/shl202/BirdNest/wiki/Week-9-Update)
 
-### Week 10 <-- We are Here
+### Week 10 
 * Make [Video Demo](http://youtu.be/JfbsgYltWcQ)
 * Write [Project Report](https://github.com/shl202/BirdNest/blob/master/doc/Bird%20Nest%20Final%20Report.pdf)
+
+### We are Done (For Now...)
