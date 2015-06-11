@@ -6,7 +6,7 @@ Somehow we managed to get the classification algorithm working again. So now we 
 
 [![Finding Bird Nests](https://github.com/shl202/BirdNest/blob/master/images/Finding%20Bird%20Nest.png)](http://youtu.be/JfbsgYltWcQ)
 
-Project Report Coming Soon.
+Read our [Final Project Report Here](https://github.com/shl202/BirdNest/blob/master/doc/Bird%20Nest%20Final%20Report.pdf). (Updated June 11, 2015)
 
 ______________________________________________________________________________________________________
 
